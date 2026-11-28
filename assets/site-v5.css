@@ -34,3 +34,11 @@ code{font:.88em ui-monospace,Menlo,monospace;background:#fffaf0;padding:.05em .3
 @media (max-width:860px){.cta4,.workcards{grid-template-columns:1fr}.strip{font-size:.9rem}nav.main{margin-left:0}}
 nav.main{gap:.75rem;font-size:.82rem;flex:1;justify-content:flex-end}
 .bar{gap:1rem}
+
+/* Practice testimonials: grouped so further quotes can be added per section */
+.tes-sec{font-size:1.05rem;margin:1.8rem 0 .6rem;font-weight:600}
+.tes-group{margin:0 0 1.2rem}
+.tes-cluster{margin:0}
+.prose blockquote .tr{font-style:normal;margin-top:.8rem;color:inherit;background:transparent}
+.prose blockquote .tr em{color:var(--soft,#666);font-style:italic;font-size:.85em;display:block;margin-bottom:.35rem;font-weight:400}
+.tes-clarification{margin:.2rem 0 1.2rem;padding:.7rem 1rem}
