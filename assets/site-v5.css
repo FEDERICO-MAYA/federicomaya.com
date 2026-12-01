@@ -9,6 +9,7 @@
 .btn.secondary{color:var(--accent);background:transparent}
 .strip{margin:0;padding:.9rem 1.1rem;background:#fffaf0;border-bottom:1px solid var(--rule);border-top:1px solid var(--rule);font:500 .95rem/1.5 var(--sans);color:var(--ink)}
 .strip b{color:var(--accent2)}
+.strip p{margin:0}.strip p+p{margin-top:.75rem}
 .sub{font:600 1.05rem var(--sans);color:var(--soft);margin:.2rem 0 1.4rem}
 .prose blockquote.q{font-style:normal;background:#fffaf0;border-left:3px solid var(--accent2);border-radius:0 6px 6px 0}
 .prose blockquote.q p{margin:.6rem 0}
