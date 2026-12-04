@@ -44,7 +44,13 @@ nav.main{gap:.75rem;font-size:.82rem;flex:1;justify-content:flex-end}
 .prose blockquote .tr em{color:var(--soft,#666);font-style:italic;font-size:.85em;display:block;margin-bottom:.35rem;font-weight:400}
 .tes-clarification{margin:.2rem 0 1.2rem;padding:.7rem 1rem}
 
-.strip figure.cryptic{margin:.9rem 0 0;max-width:22rem}
-.strip figure.cryptic img{display:block;width:100%;height:auto;border-radius:6px}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,24rem);gap:1rem 1.75rem;align-items:start}
+.strip-copy{min-width:0}
+.strip figure.cryptic{margin:0;max-width:100%;justify-self:stretch}
+.strip figure.cryptic img{display:block;width:100%;height:auto;object-fit:contain;object-position:center top;border-radius:6px}
 .strip figure.cryptic figcaption{margin-top:.45rem;font:500 .85rem/1.4 var(--sans);color:var(--soft)}
+@media (max-width:860px){
+  .strip{grid-template-columns:1fr}
+  .strip figure.cryptic{max-width:24rem}
+}
 .hero .title .role{display:block;margin-top:.35rem}
