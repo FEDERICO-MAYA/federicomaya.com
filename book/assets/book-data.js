@@ -341,8 +341,8 @@ window.BOOK = {
       "doi": "10.5281/zenodo.23174809"
     },
     {
-      "title": "The Eternity Theorem, v.46",
-      "doi": "10.5281/zenodo.24792814"
+      "title": "The Eternity Theorem, v.47",
+      "doi": "10.5281/zenodo.24868992"
     },
     {
       "title": "Maya Spectral Theory, v.3",
