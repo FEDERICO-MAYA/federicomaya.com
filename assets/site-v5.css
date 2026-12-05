@@ -54,3 +54,36 @@ nav.main{gap:.75rem;font-size:.82rem;flex:1;justify-content:flex-end}
   .strip figure.cryptic{max-width:24rem}
 }
 .hero .title .role{display:block;margin-top:.35rem}
+
+/* FMET frontier timeline on Obra */
+.fmet-line{max-width:var(--max);margin:2rem 0 2.6rem}
+.fmet-line h2{font-size:1.45rem;margin:0 0 .55rem}
+.fmet-line .line-lede{margin:0 0 1.2rem;color:var(--soft);font-size:1.05rem;max-width:40rem}
+.fmet-line .line-note{margin:.2rem 0 1.3rem;font-size:.92rem;color:var(--soft)}
+.frontier-scale{list-style:none;margin:0 0 1.8rem;padding:.9rem 1rem .75rem;display:flex;flex-wrap:wrap;gap:.35rem .2rem;align-items:flex-end;justify-content:space-between;background:#fffaf0;border:1px solid var(--rule);border-radius:6px}
+.frontier-scale li{flex:1 1 auto;min-width:4.6rem;text-align:center;position:relative;padding:.2rem .25rem .15rem;font:500 .78rem/1.25 var(--sans);color:var(--soft)}
+.frontier-scale li .val{display:block;font:600 .95rem/1.2 var(--serif);color:var(--ink);margin-top:.15rem}
+.frontier-scale li .ed{display:block;font-size:.7rem;letter-spacing:.02em;margin-top:.12rem}
+.frontier-scale li.is-now .val{color:var(--accent2)}
+.frontier-scale li.is-now{color:var(--accent2)}
+.frontier-track{display:flex;list-style:none;margin:0;padding:0;width:100%;align-items:center}
+/* vertical edition list */
+ol.fmet-editions{list-style:none;margin:0;padding:0 0 0 1.25rem;border-left:2px solid var(--rule)}
+ol.fmet-editions > li{position:relative;padding:0 0 1.45rem 1.15rem}
+ol.fmet-editions > li:last-child{padding-bottom:0}
+ol.fmet-editions > li::before{content:"";position:absolute;left:-1.25rem;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--paper);border:2px solid var(--accent2);transform:translateX(-50%);box-sizing:border-box}
+ol.fmet-editions > li.is-current{background:#fffaf0;border:1px solid var(--rule);border-radius:6px;padding:1rem 1rem 1rem 1.15rem;margin:.15rem 0 .2rem}
+ol.fmet-editions > li.is-current::before{background:var(--accent2);border-color:var(--accent2);width:.85rem;height:.85rem;top:1.15rem}
+.fmet-editions .when{display:block;font:600 .78rem/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--accent2);margin:0 0 .2rem}
+.fmet-editions h3{margin:0 0 .25rem;font-size:1.12rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem}
+.fmet-editions .badge{display:inline-block;font:700 .68rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent2);border-radius:3px;padding:.28rem .45rem;vertical-align:.12em}
+.fmet-editions p{margin:0 0 .35rem;color:var(--ink)}
+.fmet-editions .doi{font:500 .9rem var(--sans)}
+@media (max-width:640px){
+  .frontier-scale{flex-direction:column;align-items:stretch;gap:0;padding:.35rem .9rem}
+  .frontier-scale li{display:flex;flex:none;width:100%;min-width:0;justify-content:space-between;align-items:baseline;text-align:left;padding:.42rem 0;border-bottom:1px solid var(--rule)}
+  .frontier-scale li:last-child{border-bottom:0}
+  .frontier-scale li .ed,.frontier-scale li .val{display:inline;margin:0}
+  .frontier-scale li .val{font-size:1rem}
+}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

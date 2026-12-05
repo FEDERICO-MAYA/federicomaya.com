@@ -92,3 +92,20 @@ article.leaf.pending{color:var(--soft);font-style:italic;border-style:dashed}
 .wip-notice li:last-child{border-bottom:0}
 .wip-notice li strong{color:var(--ink);font-weight:600;margin-right:.35rem}
 .wip-notice .closing{margin:1rem 0 0;color:var(--soft);font-style:italic}
+
+/* Gentle hero-star motion. Disabled when the user prefers less movement.
+   The wrap is sized to the orb so the glow stays aligned. The glow lives
+   on .orbwrap, because .orb uses overflow:hidden. */
+.orbwrap{isolation:isolate;width:100%;max-width:22rem;margin-left:auto}
+.orbwrap .orb{width:100%;max-width:none;margin:0}
+.orbwrap::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:0;box-shadow:0 0 28px 10px rgba(154,106,31,.20);animation:orb-glow 9s ease-in-out infinite}
+.orb{z-index:1}
+.orb img{transform-origin:center center;animation:orb-spin 160s linear infinite}
+@keyframes orb-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes orb-glow{0%,100%{box-shadow:0 0 20px 6px rgba(154,106,31,.14)}50%{box-shadow:0 0 40px 14px rgba(154,106,31,.32)}}
+@media (prefers-reduced-motion:reduce){
+  .orb img,.orbwrap::before{animation:none}
+}
+@media (max-width:860px){
+  .orbwrap::before{display:none;animation:none}
+}
