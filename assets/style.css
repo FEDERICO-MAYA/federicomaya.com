@@ -117,3 +117,18 @@ article.leaf.pending{color:var(--soft);font-style:italic;border-style:dashed}
 @media (max-width:860px){
   .orbwrap::before{display:none;animation:none}
 }
+
+/* v3 home: author-centred */
+.persona{max-width:none}.persona>p,.persona>h3{max-width:46rem}
+.persona h3{margin-top:2.2rem}
+.arch{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0 .5rem;max-width:62rem}
+.arch-card{background:#fffaf0;border:1px solid var(--rule);border-radius:6px;padding:1rem 1.1rem;font:400 .93rem/1.55 var(--sans)}
+.arch-card h4{margin:0 0 .15rem;font:700 .75rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.arch-card h5{margin:0 0 .5rem;font:700 1rem var(--serif);color:inherit}
+.arch-card p{margin:0 0 .5rem}
+.support{max-width:46rem;font:400 .88rem/1.6 var(--sans);color:var(--soft);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.6rem 0;margin:1rem 0}
+.support-k{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.75rem;color:var(--accent2);margin-right:.4rem}
+.scope{max-width:46rem;font:400 .9rem/1.6 var(--sans);color:var(--soft);margin:1.2rem 0}
+.fmet-home>details.cite{max-width:46rem;margin:1rem 0}
+.human>p,.human>h2{max-width:46rem}
+@media (max-width:860px){.arch{grid-template-columns:1fr}}
