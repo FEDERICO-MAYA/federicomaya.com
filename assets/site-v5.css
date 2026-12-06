@@ -120,3 +120,11 @@ details.full .fmet-editions{margin-top:1rem}
 .fmet-home>p,.rq-home>p,.fmet-home>details,.fmet-home>ul.claims,.rq-home>blockquote,.cite{max-width:46rem}
 .fmet-home>.triad,.rq-home>.rq-grid,.fmet-home>.frontier-scale{max-width:62rem}
 .bridge{margin-left:0;margin-right:0}
+.rq-home h3#v54{margin-top:2.4rem}
+.rq-ver .rq-piece{font:400 .95rem/1.55 var(--sans)}
+.rq-ver .rq-piece p{margin:0 0 .6rem}
+.rq-ver code{font-size:.82em}
+.rq-home .rq-sub{margin:1.6rem 0 .5rem;font:700 .8rem var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--accent2)}
+.rq-points{max-width:46rem;padding-left:1.2rem}
+.rq-points li{margin:.45rem 0}
+.rq-home>.rq-ver{max-width:62rem}
