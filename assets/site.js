@@ -58,3 +58,27 @@
     }
   });
 })();
+
+(function () {
+  function setupHeroVideo() {
+    var video = document.querySelector(".orb-video");
+    if (!video) return;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var mobile = window.matchMedia("(max-width: 860px)").matches;
+    if (reduce || mobile) {
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.preload = "none";
+      try { video.removeAttribute("src"); video.load(); } catch (e) {}
+      return;
+    }
+    video.preload = "metadata";
+    var play = video.play();
+    if (play && play.catch) play.catch(function () {});
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupHeroVideo);
+  } else {
+    setupHeroVideo();
+  }
+})();
