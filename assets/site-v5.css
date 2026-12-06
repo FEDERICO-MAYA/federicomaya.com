@@ -87,3 +87,36 @@ ol.fmet-editions > li.is-current::before{background:var(--accent2);border-color:
   .frontier-scale li .val{font-size:1rem}
 }
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Home restructured around FMET (preview 2026-12-06) */
+.hero .eyebrow{font:700 .78rem/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin:0 0 .5rem}
+.fmet-home h3,.rq-home h3{margin-top:2rem}
+.triad{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0 1.5rem}
+.tri{background:#fffaf0;border:1px solid var(--rule);border-radius:6px;padding:1rem 1.1rem;font:400 .95rem/1.55 var(--sans)}
+.tri h4{margin:0 0 .5rem;font:700 .8rem var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--accent2)}
+.tri p{margin:0 0 .6rem}
+.lean-line{font-style:italic;font-size:.9rem;border-top:1px solid var(--rule);padding-top:.6rem;margin-top:.6rem}
+.bridge{max-width:var(--max);margin:2.6rem auto;padding:1.1rem 1.4rem;border-left:3px solid var(--accent2);background:#fffaf0;border-radius:0 6px 6px 0}
+.bridge p{margin:.2rem 0}
+.bridge-lead{font:600 1.05rem var(--serif)}
+.bridge-line{font-style:italic;color:var(--soft)}
+.rq-home .pending{display:inline-block;font:700 .72rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent2);border-radius:3px;padding:.28rem .5rem;margin-right:.5rem}
+.rq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.2rem 0}
+.rq-piece{border:1px solid var(--rule);border-radius:6px;padding:.9rem 1.1rem;background:#fff}
+.rq-piece h4{margin:0 0 .4rem;font:700 .8rem var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.rq-piece p{margin:0}
+.rq-home blockquote.closing{margin:1.4rem 0}
+.cite{margin-top:2.4rem;padding:1.1rem 1.3rem;border:1px solid var(--rule);border-radius:6px;background:var(--paper2)}
+.cite h3{margin-top:0}
+.cite-ids{list-style:none;padding:0;margin:.4rem 0 .8rem;font:500 .92rem/1.6 var(--sans)}
+.cite-pre{white-space:pre-wrap;word-break:break-word;font:.78rem/1.5 ui-monospace,Menlo,monospace;background:#fffaf0;border:1px solid var(--rule);border-radius:4px;padding:.7rem;margin:.5rem 0}
+.copy-btn{font:600 .8rem var(--sans);padding:.35rem .8rem;border:1px solid var(--accent);border-radius:2rem;background:transparent;color:var(--accent);cursor:pointer}
+.copy-btn.copied::after{content:" ✓"}
+.cite-links{margin:.4rem 0 .8rem}
+footer.site .lic{font:400 .8rem/1.5 var(--sans)}
+details.full .fmet-editions{margin-top:1rem}
+@media (max-width:860px){.triad,.rq-grid{grid-template-columns:1fr}.bridge{margin:2rem 0}}
+.fmet-home,.rq-home{max-width:none}
+.fmet-home>p,.rq-home>p,.fmet-home>details,.fmet-home>ul.claims,.rq-home>blockquote,.cite{max-width:46rem}
+.fmet-home>.triad,.rq-home>.rq-grid,.fmet-home>.frontier-scale{max-width:62rem}
+.bridge{margin-left:0;margin-right:0}
