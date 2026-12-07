@@ -61,20 +61,21 @@
 
 (function () {
   function setupHeroVideo() {
-    var video = document.querySelector(".orb-video");
-    if (!video) return;
+    var videos = document.querySelectorAll(".orb-video");
+    if (!videos.length) return;
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var mobile = window.matchMedia("(max-width: 860px)").matches;
-    if (reduce || mobile) {
-      video.removeAttribute("autoplay");
-      video.pause();
-      video.preload = "none";
-      try { video.removeAttribute("src"); video.load(); } catch (e) {}
-      return;
-    }
-    video.preload = "metadata";
-    var play = video.play();
-    if (play && play.catch) play.catch(function () {});
+    videos.forEach(function (video) {
+      if (reduce) {
+        video.removeAttribute("autoplay");
+        video.pause();
+        video.preload = "none";
+        return;
+      }
+      video.muted = true;
+      video.preload = "metadata";
+      var play = video.play();
+      if (play && play.catch) play.catch(function () {});
+    });
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", setupHeroVideo);
