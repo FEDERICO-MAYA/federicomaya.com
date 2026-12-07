@@ -143,3 +143,19 @@ details.full .fmet-editions{margin-top:1rem}
 .fmet-home>details.cite{max-width:46rem;margin:1rem 0}
 .human>p,.human>h2{max-width:46rem}
 @media (max-width:860px){.arch{grid-template-columns:1fr}}
+/* v5.2 combinada (6 dic 2026) */
+.voice{max-width:46rem;margin:1.2rem 0 1.4rem;padding:.9rem 1.1rem;border-left:3px solid var(--accent);background:#fffaf0;font:italic 400 1rem/1.6 var(--serif)}
+.voice p{margin:0}.voice cite{display:block;margin-top:.5rem;font:600 .82rem var(--sans);font-style:normal;color:var(--soft)}
+.evfigs{display:grid;grid-template-columns:1fr;gap:1.2rem;margin:1rem 0 1.6rem;max-width:62rem}
+.evfig{margin:0;background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.evfig img{display:block;width:100%;height:auto}
+.evfig figcaption{padding:.75rem 1rem;font:400 .9rem/1.55 var(--sans)}
+.evfig .sha{display:block;margin-top:.3rem;font:.72rem ui-monospace,Menlo,monospace;color:var(--soft);word-break:break-all}
+.fw-wrap{max-width:62rem;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+.fw{width:100%;border-collapse:collapse;font:400 .88rem/1.5 var(--sans)}
+.fw th,.fw td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid var(--rule)}
+.fw th{font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+.credit{max-width:46rem;font:400 .92rem/1.6 var(--sans);border-top:1px solid var(--rule);padding-top:.8rem}
+.repro{max-width:62rem;margin:2rem 0}.repro .cite-pre{overflow-x:auto;white-space:pre}
+@media (max-width:640px){.fw{font-size:.8rem}.fw th,.fw td{padding:.45rem .5rem}}
+html,body{max-width:100%;overflow-x:clip}
