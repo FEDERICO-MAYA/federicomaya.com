@@ -341,6 +341,14 @@ window.BOOK = {
       "doi": "10.5281/zenodo.23174809"
     },
     {
+      "title": "The Eternity Theorem, v.50",
+      "doi": "10.5281/zenodo.25268274"
+    },
+    {
+      "title": "The Eternity Theorem, v.49",
+      "doi": "10.5281/zenodo.25259123"
+    },
+    {
       "title": "The Eternity Theorem, v.48",
       "doi": "10.5281/zenodo.24961115"
     },
