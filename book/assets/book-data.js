@@ -39,7 +39,7 @@ window.BOOK = {
         "title": "No place and no hour",
         "paragraphs": [
           "Before the cut there is no hour and no place. That is not a poetic darkness. Time, distance, and wear are what the cut reads out.",
-          "Eternity, in this reading, is that condition. It is not a god, not a mind, and not a hidden someone. A god or a mind would already have to exist somewhere. This condition is the absence of that somewhere."
+          "Eternity, in this reading, is that condition: the permanent availability that precedes any hour or place."
         ],
         "door": null
       },
@@ -339,6 +339,10 @@ window.BOOK = {
     {
       "title": "The Formula, v.11",
       "doi": "10.5281/zenodo.23174809"
+    },
+    {
+      "title": "The Eternity Theorem, v.51",
+      "doi": "10.5281/zenodo.25397516"
     },
     {
       "title": "The Eternity Theorem, v.50",
