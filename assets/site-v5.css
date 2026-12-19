@@ -307,3 +307,12 @@ footer.site .cc-note{color:var(--ivory-soft);opacity:.85;font-size:.8rem;line-he
   .fig-mobile-stack{display:grid;grid-template-columns:1fr;gap:.75rem}
   .fig-mobile-stack img{display:block;width:100%;height:auto;border-radius:6px;background:#fff}
 }
+
+/* High-contrast inline code inside midnight-blue sections */
+.strip code,.hero code,.evfig code,.heritage-banner code,footer.site code{
+  background:rgba(217,182,106,.14);
+  color:#f6e7c1;
+  border:1px solid rgba(217,182,106,.28);
+  padding:.08rem .35rem;
+  border-radius:4px;
+}
