@@ -316,3 +316,10 @@ footer.site .cc-note{color:var(--ivory-soft);opacity:.85;font-size:.8rem;line-he
   padding:.08rem .35rem;
   border-radius:4px;
 }
+
+/* Genealogy lists on apellido-maya.html */
+.prose ol.genealogy{list-style:none;counter-reset:gen;padding:0;margin:1rem 0 1.4rem;border-top:1px solid var(--rule)}
+.prose ol.genealogy li{counter-increment:gen;position:relative;padding:.55rem 0 .55rem 3.2rem;border-bottom:1px solid var(--rule);margin:0}
+.prose ol.genealogy li::before{content:counter(gen);position:absolute;left:0;top:.55rem;width:2.2rem;text-align:center;font:600 .8rem/1.7 var(--sans);color:var(--accent2);border:1px solid var(--rule);border-radius:1rem;background:var(--paper2)}
+.prose ul.sources{padding-left:1.2rem;font-size:.96rem;color:var(--soft)}
+.prose ul.sources li{margin:.3rem 0}
