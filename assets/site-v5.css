@@ -323,3 +323,15 @@ footer.site .cc-note{color:var(--ivory-soft);opacity:.85;font-size:.8rem;line-he
 .prose ol.genealogy li::before{content:counter(gen);position:absolute;left:0;top:.55rem;width:2.2rem;text-align:center;font:600 .8rem/1.7 var(--sans);color:var(--accent2);border:1px solid var(--rule);border-radius:1rem;background:var(--paper2)}
 .prose ul.sources{padding-left:1.2rem;font-size:.96rem;color:var(--soft)}
 .prose ul.sources li{margin:.3rem 0}
+
+/* v.57: keep the 11-tab navigation (incl. Algoritmos) on one line on desktop */
+@media (min-width:1101px){
+  header.site .bar{max-width:84rem}
+  nav.main{gap:.68rem}
+}
+@media (min-width:761px) and (max-width:1100px){
+  header.site .bar{flex-wrap:nowrap;gap:.8rem}
+  nav.main{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:flex-start;min-width:0}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{white-space:nowrap;flex:0 0 auto}
+}
