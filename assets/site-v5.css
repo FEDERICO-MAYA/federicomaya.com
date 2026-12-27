@@ -243,6 +243,9 @@ footer.site .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-bot
 footer.site .pn{color:var(--ivory-soft);opacity:.92;font-size:.82rem;line-height:1.55;margin-top:.6rem}
 footer.site .cc-note{color:var(--ivory-soft);opacity:.85;font-size:.8rem;line-height:1.5;margin-top:.45rem}
 
+/* Epistemic [E] badge */
+.tag.E{background:#43508a}
+
 /* Epistemic [OPEN] badge */
 .tag.OPEN{background:var(--navy);color:var(--gold);border:1px solid var(--gold-soft)}
 
@@ -298,6 +301,8 @@ footer.site .cc-note{color:var(--ivory-soft);opacity:.85;font-size:.8rem;line-he
 }
 
 /* Responsive Mantis v.51 graphics */
+.strip:has(.hitos-graphic),.strip:not(:has(.strip-copy)){display:block}
+.strip:has(.hitos-graphic) .strip-copy{max-width:62rem}
 .hitos-graphic{margin:0 0 1.1rem;border-radius:8px;overflow:hidden;border:1px solid var(--gold-soft);background:var(--navy)}
 .hitos-graphic img{display:block;width:100%;height:auto}
 .fig-mobile-stack{display:none}
